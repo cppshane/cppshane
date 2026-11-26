@@ -1,6 +1,6 @@
 <img align="left" src="https://cdn.shaneduffy.io/shaneduffy/miku.gif" />
 
-<h3><a href="https://shaneduffy.io">shaneduffy.io</a></h3>
+<h3><a href="https://cppshane.com">cppshane.com</a></h3>
 <em>“... and if you gaze into the code, the code gazes also into you.”</em>
 <br>
 <br>
