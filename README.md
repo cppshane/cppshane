@@ -1,7 +1,9 @@
-<img align="left" src="https://cdn.shaneduffy.io/shaneduffy/miku.gif" width="160" />
+<img align="left" src="https://cdn.shaneduffy.io/shaneduffy/miku.gif" />
 
 <h3><a href="https://shaneduffy.io">shaneduffy.io</a></h3>
 <em>“... and if you gaze into the code, the code gazes also into you.”</em>
+<br>
+<br>
 
 <pre>
 ├─ <b>prefs</b>     c# / c++ / angular / capacitor
