@@ -12,10 +12,11 @@
 ├─ <b>input</b>     dresden files / 推しの子 / ボーカロイド / ddr
 ├─ <b>output</b>    <a href="https://github.com/cppshane">github/@cppshane</a> / <a href="https://www.youtube.com/@cppshane">youtube/@cppshane</a>
 ├─ <b>transit</b>   ftrr / m3p
-├─ <b>contact</b>   matrix / <a href="mailto:shane@shaneduffy.io">email</a> / <a href="https://twitter.com/cppshane">twitter</a>
+├─ <b>contact</b>   <a href="YOUR_MATRIX_URL">matrix</a> / <a href="mailto:shane@shaneduffy.io">email</a> / <a href="https://twitter.com/cppshane">twitter</a>
 ├─ <b>keys</b>      eth <code>0x1643AA18B902EF8B8C213B411707FFDB88415C13</code>
 │            gpg <a href="https://github.com/cppshane.gpg">0B203FDFFD1E9EC8</a>
-├─ <b>nodes</b>     <a href="https://github.com/cppshane">github</a> / stackoverflow / anilist / goodreads / trakt / <a href="https://twitter.com/cppshane">twitter</a> / reddit
+├─ <b>nodes</b>     <a href="https://github.com/cppshane">github</a> / <a href="YOUR_STACKOVERFLOW_URL">stackoverflow</a> / <a href="YOUR_ANILIST_URL">anilist</a>
+│            <a href="YOUR_GOODREADS_URL">goodreads</a> / <a href="YOUR_TRAKT_URL">trakt</a> / <a href="https://twitter.com/cppshane">twitter</a> / <a href="YOUR_REDDIT_URL">reddit</a>
 └─ <b>status</b>    sf / dev@docusign / online, probably
 </pre>
 
