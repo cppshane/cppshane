@@ -8,7 +8,6 @@
 <pre>
 ├─ <b>prefs</b>     c# / c++ / angular / capacitor
 ├─ <b>learning</b>  hardware / xr / japanese
-├─ <b>certs</b>     kcna / az-204
 ├─ <b>input</b>     dresden files / 推しの子 / ボーカロイド / ddr
 ├─ <b>output</b>    <a href="https://github.com/cppshane">github/@cppshane</a> / <a href="https://www.youtube.com/@cppshane">youtube/@cppshane</a>
 ├─ <b>transit</b>   ftrr / m3p
